@@ -1,0 +1,29 @@
+/* Genel Tipografi ve İyileştirmeler */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* Kartların hover efektleri */
+.course-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: none !important;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Form alanlarına odaklanıldığında yeşil Bootstrap teması tonu */
+.form-control:focus, .form-select:focus, .form-check-input:focus {
+    border-color: #198754;
+    box-shadow: 0 0 0 0.25xlrem rgba(25, 135, 84, 0.25);
+}
+
+/* Yapışkan filtre panelinin mobilde taşmaması için */
+@media (max-width: 767.98px) {
+    .sticky-md-top {
+        position: static !important;
+    }
+}
